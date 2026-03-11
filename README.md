@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi 👋 I'm Vidhi Yadwar
 
-<!--
-**VidhiYadwar/VidhiYadwar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 AI & Machine Learning Enthusiast  
+🚀 Building AI Projects  
+🎯 Goal: Work at top tech companies
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 Projects
+
+### AI Resume Scanner
+AI powered system that scans resumes and ranks candidates using ATS scoring.
+
+Tech Used:
+Python • Streamlit • NLP • Plotly
+
+GitHub Repo:
+https://github.com/VidhiYadwar/AI-RESUME-SCANNER
+
+---
+
+## 🛠 Tech Stack
+
+Python  
+Machine Learning  
+Artificial Intelligence  
+Data Science  
+Streamlit  
+Git  
+GitHub
+
+---
+
+## 📊 GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=VidhiYadwar&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=VidhiYadwar&layout=compact&theme=radical)
+
+---
+
+⭐ Always learning AI and building impactful projects.
